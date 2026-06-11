@@ -1,0 +1,97 @@
+track,stem,pred_si_sdr,mixture_si_sdr,si_sdr_improvement,target_rms,model
+Ben James - 1973 (rap),bass,4.310836187967445,-4.781106034807017,9.091942222774463,0.028451381905165513,3rd try — per stem sigmoid Unet
+Ben James - 1973 (rap),drums,4.087155651289911,-3.9623284077026586,8.049484058992569,0.03175178967727998,3rd try — per stem sigmoid Unet
+Ben James - 1973 (rap),vocals,8.187731256298285,-2.1989931475654485,10.386724403863735,0.03664459255033822,3rd try — per stem sigmoid Unet
+Ben James - 1973 (rap),other,-0.6273409339725865,-9.743659577512268,9.116318643539682,0.023551170519582703,3rd try — per stem sigmoid Unet
+Centenary - Stay or Leave (rock),bass,3.398538849599758,-5.673866119509208,9.072404969108966,0.022762564270369958,3rd try — per stem sigmoid Unet
+Centenary - Stay or Leave (rock),drums,6.961577570525109,-4.8532543201657425,11.81483189069085,0.02431264997838219,3rd try — per stem sigmoid Unet
+Centenary - Stay or Leave (rock),vocals,7.617121166874519,-3.523962545558168,11.141083712432687,0.02632175661832309,3rd try — per stem sigmoid Unet
+Centenary - Stay or Leave (rock),other,2.3971786162655846,-5.74615321155033,8.143331827815913,0.024821200241663184,3rd try — per stem sigmoid Unet
+Firefly - Alone At Christmas (musical_theatre),bass,4.2048936913836465,-7.310326727719022,11.515220419102668,0.024535095209333013,3rd try — per stem sigmoid Unet
+Firefly - Alone At Christmas (musical_theatre),drums,8.063472161358607,-2.6591986935442735,10.72267085490288,0.03639758760907236,3rd try — per stem sigmoid Unet
+Firefly - Alone At Christmas (musical_theatre),vocals,9.418922245205373,-2.033904798888953,11.452827044094326,0.037423872904760784,3rd try — per stem sigmoid Unet
+Firefly - Alone At Christmas (musical_theatre),other,1.2196816426552273,-9.47381303734215,10.693494679997379,0.023848763319475202,3rd try — per stem sigmoid Unet
+Firefly - Ghetto In My Heart (singer_songwriter),bass,5.898314716217323,-3.7218082646030832,9.620122980820407,0.03608134982817439,3rd try — per stem sigmoid Unet
+Firefly - Ghetto In My Heart (singer_songwriter),drums,5.609831055677683,-4.187609439191759,9.797440494869441,0.03383247353857971,3rd try — per stem sigmoid Unet
+Firefly - Ghetto In My Heart (singer_songwriter),vocals,4.539327014832192,-7.1709919387811585,11.71031895361335,0.026259519935045852,3rd try — per stem sigmoid Unet
+Firefly - Ghetto In My Heart (singer_songwriter),other,3.7663658638984305,-4.450650210457069,8.217016074355499,0.038363991770519655,3rd try — per stem sigmoid Unet
+Firefly - Gloria's Swan Song (musical_theatre),bass,,,,0.0,3rd try — per stem sigmoid Unet
+Firefly - Gloria's Swan Song (musical_theatre),drums,,,,0.0,3rd try — per stem sigmoid Unet
+Firefly - Gloria's Swan Song (musical_theatre),vocals,13.941925675157922,8.141803544814408,5.800122130343514,0.05522526307634618,3rd try — per stem sigmoid Unet
+Firefly - Gloria's Swan Song (musical_theatre),other,5.356317416155871,-7.886013872279167,13.24233128843504,0.027573604694988544,3rd try — per stem sigmoid Unet
+Firefly - Remember Me To David (singer_songwriter),bass,5.007438260618101,-6.009373832581684,11.016812093199785,0.03243448492887866,3rd try — per stem sigmoid Unet
+Firefly - Remember Me To David (singer_songwriter),drums,10.555581743491619,-4.1574923070717755,14.713074050563394,0.03737655521696628,3rd try — per stem sigmoid Unet
+Firefly - Remember Me To David (singer_songwriter),vocals,12.086064509865189,-2.414783970924545,14.500848480789735,0.042210757289173326,3rd try — per stem sigmoid Unet
+Firefly - Remember Me To David (singer_songwriter),other,3.7134564656905074,-8.248767567011747,11.962224032702254,0.02745345950621208,3rd try — per stem sigmoid Unet
+Firefly - The Long Way (singer_songwriter),bass,6.447893754448257,-1.826129514025586,8.274023268473844,0.03021508675949757,3rd try — per stem sigmoid Unet
+Firefly - The Long Way (singer_songwriter),drums,7.574246221623575,-1.6203999753431766,9.194646196966751,0.031192582646466318,3rd try — per stem sigmoid Unet
+Firefly - The Long Way (singer_songwriter),vocals,5.838672694915001,-8.67707629462087,14.51574898953587,0.01709949218292722,3rd try — per stem sigmoid Unet
+Firefly - The Long Way (singer_songwriter),other,1.049763586138088,-11.366329210863832,12.41609279700192,0.01454459983844485,3rd try — per stem sigmoid Unet
+Firefly - You Can Bring The Sunshine (singer_songwriter),bass,,,,0.0,3rd try — per stem sigmoid Unet
+Firefly - You Can Bring The Sunshine (singer_songwriter),drums,7.674439452409061,-6.403468604213184,14.077908056622245,0.0103979389822195,3rd try — per stem sigmoid Unet
+Firefly - You Can Bring The Sunshine (singer_songwriter),vocals,12.105422798019012,1.7154024310117029,10.39002036700731,0.018146809504428818,3rd try — per stem sigmoid Unet
+Firefly - You Can Bring The Sunshine (singer_songwriter),other,6.112330738569661,-5.598152312547981,11.710483051117642,0.012258477151450056,3rd try — per stem sigmoid Unet
+Fröst - Keratin (electronic),bass,5.052794966412013,-5.030463915945215,10.083258882357228,0.03892153719528843,3rd try — per stem sigmoid Unet
+Fröst - Keratin (electronic),drums,3.770821961752706,-5.982759653283929,9.753581615036635,0.037673058735080825,3rd try — per stem sigmoid Unet
+Fröst - Keratin (electronic),vocals,12.086311449015682,-0.8437076148487487,12.93001906386443,0.053613958503933794,3rd try — per stem sigmoid Unet
+Fröst - Keratin (electronic),other,1.4240308426152732,-9.477578501133761,10.901609343749035,0.028576577111858018,3rd try — per stem sigmoid Unet
+Halos On Hooligans - Perpetual Fright (rock),bass,3.661965256233915,-5.462695423214771,9.124660679448686,0.041359905632296794,3rd try — per stem sigmoid Unet
+Halos On Hooligans - Perpetual Fright (rock),drums,3.7491489707001797,-3.402640094810163,7.151789065510343,0.05352295666666123,3rd try — per stem sigmoid Unet
+Halos On Hooligans - Perpetual Fright (rock),vocals,3.7585651212102436,-4.871601782408906,8.630166903619148,0.049208109673312704,3rd try — per stem sigmoid Unet
+Halos On Hooligans - Perpetual Fright (rock),other,-0.04098011206340784,-5.863770294342077,5.822790182278669,0.05108981898388997,3rd try — per stem sigmoid Unet
+Holy Magick - Below (rock),bass,2.034684629492447,-4.413931551247114,6.4486161807395606,0.021509550195208817,3rd try — per stem sigmoid Unet
+Holy Magick - Below (rock),drums,0.5177751440593406,-10.314493847926112,10.832268991985453,0.012348316181951757,3rd try — per stem sigmoid Unet
+Holy Magick - Below (rock),vocals,2.4761105976868847,-6.272651304218297,8.748761901905182,0.020097222943754572,3rd try — per stem sigmoid Unet
+Holy Magick - Below (rock),other,2.049605109374265,-0.744144432940024,2.7937495423142886,0.03056614355041017,3rd try — per stem sigmoid Unet
+Holy Magick - Is It All On Me (rock),bass,5.435344729163814,-4.273545867882992,9.708890597046807,0.04040223207571806,3rd try — per stem sigmoid Unet
+Holy Magick - Is It All On Me (rock),drums,10.94989637239766,-1.093987337823949,12.043883710221609,0.05149902659338759,3rd try — per stem sigmoid Unet
+Holy Magick - Is It All On Me (rock),vocals,1.774683000135053,-9.98881185581412,11.763494855949173,0.02462289161376137,3rd try — per stem sigmoid Unet
+Holy Magick - Is It All On Me (rock),other,2.469996887630837,-6.224504129811793,8.69450101744263,0.04045139689934372,3rd try — per stem sigmoid Unet
+Holy Magick - It's Your Money (rock),bass,9.038873595785276,-1.928818486326231,10.967692082111506,0.05572096046161551,3rd try — per stem sigmoid Unet
+Holy Magick - It's Your Money (rock),drums,5.129420405815126,-6.6675266884461095,11.796947094261235,0.037123733037575365,3rd try — per stem sigmoid Unet
+Holy Magick - It's Your Money (rock),vocals,14.7590220410577,-2.129366032142875,16.888388073200574,0.05703356492291772,3rd try — per stem sigmoid Unet
+Holy Magick - It's Your Money (rock),other,2.7403963715195174,-11.866954841327985,14.607351212847503,0.02609467823845095,3rd try — per stem sigmoid Unet
+Holy Magick - Panic! (rock),bass,3.5211497910433707,-8.939166451624432,12.460316242667803,0.024055617139521715,3rd try — per stem sigmoid Unet
+Holy Magick - Panic! (rock),drums,4.689210303681348,-9.631489568171606,14.320699871852954,0.022237042676165202,3rd try — per stem sigmoid Unet
+Holy Magick - Panic! (rock),vocals,8.367715422381211,-2.0851003250091944,10.452815747390407,0.04504602874182612,3rd try — per stem sigmoid Unet
+Holy Magick - Panic! (rock),other,6.261954635505981,-1.7695837829608798,8.03153841846686,0.0487792360694439,3rd try — per stem sigmoid Unet
+Horizon - Get It Together (electronic),bass,-4.145975381985453,-7.555571552778747,3.409596170793294,0.02122764053398254,3rd try — per stem sigmoid Unet
+Horizon - Get It Together (electronic),drums,1.7222961552544092,-7.93390189810869,9.656198053363099,0.01738000489686366,3rd try — per stem sigmoid Unet
+Horizon - Get It Together (electronic),vocals,4.567791363873105,-0.4774759903260429,5.045267354199147,0.03170254235799727,3rd try — per stem sigmoid Unet
+Horizon - Get It Together (electronic),other,-1.4187892518123246,-5.049398471070825,3.6306092192585004,0.024692266063865993,3rd try — per stem sigmoid Unet
+Iain Kerr & Friends - It Was Only Ever You (blues),bass,8.947583129442572,-1.2299904032476134,10.177573532690186,0.040596391440178174,3rd try — per stem sigmoid Unet
+Iain Kerr & Friends - It Was Only Ever You (blues),drums,3.4777428410472466,-9.243447403698084,12.721190244745332,0.020537244130294223,3rd try — per stem sigmoid Unet
+Iain Kerr & Friends - It Was Only Ever You (blues),vocals,9.63395588438718,-3.5383024612949714,13.172258345682152,0.03457329565984431,3rd try — per stem sigmoid Unet
+Iain Kerr & Friends - It Was Only Ever You (blues),other,6.954692586057511,-7.2669640124823704,14.22165659853988,0.026853384141317434,3rd try — per stem sigmoid Unet
+Modified Freq - Fire (rock),bass,6.788691342835069,0.4567732160709209,6.331918126764148,0.044092853225642215,3rd try — per stem sigmoid Unet
+Modified Freq - Fire (rock),drums,7.05852675349824,-1.8743736925183263,8.932900446016566,0.03825403500694427,3rd try — per stem sigmoid Unet
+Modified Freq - Fire (rock),vocals,-1.5627505686031007,-10.550938956055626,8.988188387452526,0.01700618999160176,3rd try — per stem sigmoid Unet
+Modified Freq - Fire (rock),other,,,,0.0,3rd try — per stem sigmoid Unet
+Rivum - Hating On Me (rap),bass,,,,0.003504188326420216,3rd try — per stem sigmoid Unet
+Rivum - Hating On Me (rap),drums,0.25394579091400243,-13.084561533791257,13.33850732470526,0.006208598119641778,3rd try — per stem sigmoid Unet
+Rivum - Hating On Me (rap),vocals,,,,2.2121670462910814e-05,3rd try — per stem sigmoid Unet
+Rivum - Hating On Me (rap),other,13.661418597302927,10.106228497431786,3.5551900998711403,0.025167500668574615,3rd try — per stem sigmoid Unet
+Strugzy - Reach Out (rap),bass,8.831743273013105,-0.39595583525595063,9.227699108269055,0.047493172876067025,3rd try — per stem sigmoid Unet
+Strugzy - Reach Out (rap),drums,4.224148544687413,-6.909120747017842,11.133269291705254,0.0301355041232567,3rd try — per stem sigmoid Unet
+Strugzy - Reach Out (rap),vocals,6.606650425753515,-5.09856677001122,11.705217195764735,0.03768716926056561,3rd try — per stem sigmoid Unet
+Strugzy - Reach Out (rap),other,-0.8483572752468294,-7.847140830677755,6.998783555430926,0.035412128860021944,3rd try — per stem sigmoid Unet
+"Sunny Side Up - 1,2,3,4,5,6 Pick Up Sticks (pop)",bass,4.780285841181463,-3.580711762812055,8.360997603993518,0.03963526214361099,3rd try — per stem sigmoid Unet
+"Sunny Side Up - 1,2,3,4,5,6 Pick Up Sticks (pop)",drums,6.621865180489706,-1.3188090955211975,7.940674276010904,0.04682359524529086,3rd try — per stem sigmoid Unet
+"Sunny Side Up - 1,2,3,4,5,6 Pick Up Sticks (pop)",vocals,7.674554676098609,-7.04163299871748,14.716187674816089,0.02973485368614636,3rd try — per stem sigmoid Unet
+"Sunny Side Up - 1,2,3,4,5,6 Pick Up Sticks (pop)",other,-1.5492770015059216,-9.44826505998418,7.898988058478259,0.03623181229874526,3rd try — per stem sigmoid Unet
+Sunny SIde Up - Ding Dong Bell (pop),bass,8.874674711913169,-4.143981235049457,13.018655946962626,0.04563955565356195,3rd try — per stem sigmoid Unet
+Sunny SIde Up - Ding Dong Bell (pop),drums,6.7373265662794015,-6.098397077766426,12.835723644045828,0.04049221081490834,3rd try — per stem sigmoid Unet
+Sunny SIde Up - Ding Dong Bell (pop),vocals,13.752125665209467,-2.0445728425549863,15.796698507764454,0.05103287059459109,3rd try — per stem sigmoid Unet
+Sunny SIde Up - Ding Dong Bell (pop),other,3.4924800906861853,-9.145614331673933,12.638094422360119,0.03676053219121176,3rd try — per stem sigmoid Unet
+Sunny SIde Up - Old Mother Hubbard (pop),bass,11.699804345398896,0.41387686506969973,11.285927480329196,0.05284607658927511,3rd try — per stem sigmoid Unet
+Sunny SIde Up - Old Mother Hubbard (pop),drums,6.218681555574635,-8.449668546513623,14.668350102088258,0.028005630761550843,3rd try — per stem sigmoid Unet
+Sunny SIde Up - Old Mother Hubbard (pop),vocals,14.377838304065696,-4.44537137083392,18.823209674899616,0.037743932078725534,3rd try — per stem sigmoid Unet
+Sunny SIde Up - Old Mother Hubbard (pop),other,1.972289083332459,-11.557763126229599,13.530052209562058,0.027279335325717555,3rd try — per stem sigmoid Unet
+Sunny SIde Up - Rock A Bye Baby (pop),bass,11.75802374630209,-2.1778519332713313,13.93587567957342,0.04671640532105488,3rd try — per stem sigmoid Unet
+Sunny SIde Up - Rock A Bye Baby (pop),drums,4.990316578793612,-11.48623817084543,16.476554749639043,0.020127375406368782,3rd try — per stem sigmoid Unet
+Sunny SIde Up - Rock A Bye Baby (pop),vocals,11.475795350571516,-1.066352174119896,12.542147524691412,0.05216054234800873,3rd try — per stem sigmoid Unet
+Sunny SIde Up - Rock A Bye Baby (pop),other,2.3896654023780313,-8.618030079641496,11.007695482019528,0.03718415656549079,3rd try — per stem sigmoid Unet
+Vinegar Stroke - I Gave You Power (rock),bass,8.902337207097732,0.06527848116694854,8.837058725930783,0.04928983902439199,3rd try — per stem sigmoid Unet
+Vinegar Stroke - I Gave You Power (rock),drums,7.922642048627752,-2.2642586127789706,10.186900661406723,0.042316002481139404,3rd try — per stem sigmoid Unet
+Vinegar Stroke - I Gave You Power (rock),vocals,6.633579004258361,-13.887896138767882,20.521475143026244,0.013819591571786813,3rd try — per stem sigmoid Unet
+Vinegar Stroke - I Gave You Power (rock),other,4.396404598249825,-10.401406274955837,14.797810873205663,0.025271210186050188,3rd try — per stem sigmoid Unet

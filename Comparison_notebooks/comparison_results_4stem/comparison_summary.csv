@@ -1,0 +1,5 @@
+model,n_scores,mean_sdr_overall,median_sdr_overall,mean_bass_sdr,mean_drums_sdr,mean_vocals_sdr,mean_other_sdr,median_bass_sdr,median_drums_sdr,median_vocals_sdr,median_other_sdr,mean_improvement_overall,median_improvement_overall,mean_bass_improvement,mean_drums_improvement,mean_vocals_improvement,mean_other_improvement,median_bass_improvement,median_drums_improvement,median_vocals_improvement,median_other_improvement
+"1st try — small (22kHz, base=16)",90,5.495,5.058,5.587,5.572,8.215,2.615,4.896,5.745,8.047,2.421,10.601,10.591,9.235,11.44,12.184,9.427,9.119,10.863,11.597,10.054
+"2nd try — medium (44kHz, base=32)",90,6.164,5.752,6.328,6.308,8.659,3.374,5.731,6.147,9.074,2.901,11.267,11.329,10.02,12.117,12.594,10.23,9.952,12.263,12.097,11.012
+3rd try — per stem sigmoid Unet,90,5.667,5.243,5.926,5.59,8.266,2.911,5.435,5.61,8.188,2.397,10.771,10.867,9.618,11.398,12.201,9.767,9.62,11.133,11.71,10.693
+4thtry — per stem sigmoid Unet,90,5.648,5.482,5.627,5.833,8.296,2.833,5.53,5.688,8.533,2.316,10.751,10.861,9.318,11.642,12.231,9.689,9.176,11.805,12.141,10.394

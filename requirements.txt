@@ -1,0 +1,9 @@
+streamlit==1.56.0
+numpy==2.4.6
+torch==2.11.0
+torchaudio==2.11.0
+demucs==4.0.1
+librosa==0.11.0
+soundfile==0.13.1
+lameenc==1.8.2
+audio-separator==0.44.1

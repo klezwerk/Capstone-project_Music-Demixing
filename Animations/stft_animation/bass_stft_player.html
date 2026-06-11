@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>bass STFT - 1-second snap player</title>
+<style>
+  body { margin: 0; font-family: -apple-system, Segoe UI, Roboto, sans-serif;
+          background: #111; color: #eee; display: flex; flex-direction: column;
+          align-items: center; padding: 24px; gap: 14px; }
+  h1   { font-weight: 500; font-size: 16px; margin: 0; }
+  video { max-width: 100%; height: auto; border-radius: 6px;
+           box-shadow: 0 4px 24px rgba(0,0,0,0.5); }
+  .controls { display: flex; gap: 10px; align-items: center;
+               background: #1c1c1c; padding: 10px 14px; border-radius: 8px; }
+  button { background: #2a2a2a; color: #eee; border: 1px solid #3a3a3a;
+            padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+  button:hover { background: #353535; }
+  .slider-wrap { display: flex; flex-direction: column; align-items: center;
+                  gap: 4px; width: min(900px, 92vw); }
+  .slider-row { display: flex; align-items: center; gap: 10px; width: 100%; }
+  input[type=range] { flex: 1; accent-color: #f59e0b; }
+  .time  { font-variant-numeric: tabular-nums; min-width: 6ch; text-align: center;
+            font-size: 14px; color: #ddd; }
+  .hint  { font-size: 12px; color: #888; }
+</style>
+</head>
+<body>
+  <h1>STFT of bass.wav - 10-second slice, real-time</h1>
+  <video id="vid" src="bass_stft_buildup.mp4" controls preload="auto"></video>
+
+  <div class="slider-wrap">
+    <div class="slider-row">
+      <span class="time" id="cur">0 s</span>
+      <input id="slider" type="range" min="0" max="10" step="1" value="0" />
+      <span class="time" id="dur">10 s</span>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="back">&laquo; -1 s</button>
+    <button id="playpause">Play / Pause</button>
+    <button id="fwd">+1 s &raquo;</button>
+    <button id="restart">Restart</button>
+  </div>
+
+  <p class="hint">Slider snaps in 1-second steps. Arrow keys: +/- 1 s. Space: play/pause.</p>
+
+<script>
+  const v       = document.getElementById('vid');
+  const slider  = document.getElementById('slider');
+  const curEl   = document.getElementById('cur');
+  const durEl   = document.getElementById('dur');
+
+  const fmt    = s => Math.round(s) + ' s';
+  const snap   = s => Math.max(0, Math.min(Math.round(s), Math.floor(v.duration || 10)));
+  const jumpTo = s => { v.currentTime = snap(s); slider.value = snap(s); curEl.textContent = fmt(slider.value); };
+
+  v.addEventListener('loadedmetadata', () => {
+    const d = Math.floor(v.duration);
+    slider.max = d; durEl.textContent = d + ' s';
+  });
+  v.addEventListener('timeupdate', () => {
+    if (document.activeElement !== slider) {
+      slider.value = snap(v.currentTime);
+      curEl.textContent = fmt(slider.value);
+    }
+  });
+  slider.addEventListener('input', () => jumpTo(parseInt(slider.value, 10)));
+
+  document.getElementById('back').onclick      = () => jumpTo(v.currentTime - 1);
+  document.getElementById('fwd').onclick       = () => jumpTo(v.currentTime + 1);
+  document.getElementById('restart').onclick   = () => jumpTo(0);
+  document.getElementById('playpause').onclick = () => v.paused ? v.play() : v.pause();
+
+  window.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { jumpTo(v.currentTime + 1); e.preventDefault(); }
+    if (e.key === 'ArrowLeft')  { jumpTo(v.currentTime - 1); e.preventDefault(); }
+    if (e.key === ' ')          { v.paused ? v.play() : v.pause(); e.preventDefault(); }
+  });
+</script>
+</body>
+</html>

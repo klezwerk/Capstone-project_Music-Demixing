@@ -1,0 +1,6 @@
+model,n_scores,mean_sdr_overall,median_sdr_overall,mean_vocals_sdr,mean_accompaniment_sdr,median_vocals_sdr,median_accompaniment_sdr,mean_improvement_overall,median_improvement_overall,mean_vocals_improvement,mean_accompaniment_improvement,median_vocals_improvement,median_accompaniment_improvement
+unet — vocals 1st try,47,8.507,8.479,5.697,11.201,5.552,10.182,7.053,7.442,9.665,4.551,9.114,5.996
+unet — vocals 3rd try,47,11.68,11.612,8.741,14.496,8.906,13.342,10.226,10.88,12.709,7.845,12.407,9.147
+unet — vocals 6th try_xtrack,47,11.825,11.78,8.835,14.69,8.946,13.447,10.371,11.538,12.803,8.039,12.562,9.144
+1_mask_baseline_model,47,4.111,3.107,0.58,7.495,0.762,6.709,2.63,3.663,4.617,0.726,4.788,2.71
+1_mask_baseline_model(2),47,4.37,3.432,0.065,8.496,0.322,6.309,2.889,2.867,4.102,1.727,4.179,2.218
